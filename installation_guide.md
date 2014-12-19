@@ -22,7 +22,7 @@ Create your application source folder (ex: ~/projects/RevueFLaskServer) and clon
 
 `cd application`
 
-`git clone link .`
+`git clone https://github.com/VTK-Revue/revue-flask-server.git .`
 
 ### 3. Install and configure Virtualenv
 To keep your full system clear we use a virutal environment to install python and our dependencies. This results in a clean centralized installation of the python version we use. This way it is also possible to use different versions of python for different projects on the same system.
