@@ -63,11 +63,17 @@ To run a Python application in Apache we need to install the WSGI module:
 This module will read a *.wsgi file in your application directory and create a process to run it. Create a file application.wsgi in your application source directory (the directory that contains the application/ and venv/ directories). Paste to following text in it:
 
 > import os, sys
+
 > VIRTUALENV_DIR = '$PATH_TO_SOURCE/venv'
+
 > PROJECT_DIR = '$PATH_TO_SOURCE/application'
+
 > activate_this = os.path.join(VIRTUALENV_DIR, 'bin', 'activate_this.py')
+
 > execfile(activate_this, dict(__file__=activate_this))
+
 > sys.path.append(PROJECT_DIR)
+
 > from revue_dev import app as application
 
 Make sure you change the PATH_TO_SOURCE to the path of your source folder. Now we are going to setup the apache host. First we create a directory for the log files:
@@ -81,19 +87,33 @@ We will now create the Apache configuration file.
 Create a file called APPLICATION_NAME.conf (choose your own application name) and paste the following code into it:
 
 > \<VirtualHost *:80>
+
 >   ServerName APPLICATION_NAME
+
 >   WSGIDaemonProcess APPLICATION_NAME user=www-data group=www-data threads=5
+
 >   WSGIScriptAlias / PATH_TO_SOURCE/application.wsgi
+
 >   WSGIScriptReloading On
+
 >   \<Directory PATH_TO_SOURCE/application>
+
 >     WSGIProcessGroup revue_dev
+
 >     WSGIApplicationGroup %{GLOBAL}
+
 >     Order deny,allow
+
 >     Allow from all
+
 >   \</Directory>
+
 >   LogLevel warn
+
 >   ErrorLog PATH_TO_SOURCE/log/error.log
+
 >   CustomLog PATH_TO_SOURCE/log/access.log combined
+
 > \</VirtualHost>
 
 Now enable your site:
