@@ -4,11 +4,11 @@ This guide will help you installing the revue-flask server. The guide is written
 ### 1. Install apache
 If you just want to run the application localy you kan skip this step, otherwise: nstall apache 2.4.
 
-`sudo apt-get install apache2`
+``sudo apt-get install apache2``
 
 ### 2. Get the files
 
-`Install git on your system`
+```Install git on your system```
 
 `sudo apt-get install git-core`
 
@@ -53,3 +53,5 @@ You can view your application by browsing [http://127.0.0.1:5000/](http://127.0.
 If you want to host the application on your netwerk, then proceed to step 4. Otherwise the installation is finished.
 
 ### 4. Setup apache
+To run this application we need to install the WSGI module
+    sudo apt-get install libapache2-mod-wsgi`
