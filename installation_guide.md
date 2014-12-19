@@ -1,9 +1,11 @@
 # Installation guide
+
 This guide will help you installing the revue-flask server. The guide is written for and tested with a clean installation of Ubuntu 14.04 LTS.
 
 ## 1. Getting the files
 
 Install git on your system. On Ubuntu/Debian:
+
 `sudo apt-get install git-core`
 
 Create your application source folder (e.g. ~/projects/RevueFlaskServer) and clone the repository.
@@ -54,7 +56,7 @@ On Ubuntu/Debian, install Apache from the official repositories:
 `sudo apt-get install apache2`
 
 ## 5. Setting up Apache
-To run a Python application in Apache  we need to install the WSGI module:
+To run a Python application in Apache we need to install the WSGI module:
 
 `sudo apt-get install libapache2-mod-wsgi`
 
@@ -72,9 +74,11 @@ Make sure you change the PATH_TO_SOURCE to the path of your source folder. Now w
 
 `mkdir log`
 
-Now we will create the apache host file in the right directory.
+We will now create the Apache configuration file.
+
 `cd /etc/apache2/sites-available`
-Now create a file called APPLICATION_NAME.conf (choose your own application name) and paste the following code into it:
+
+Create a file called APPLICATION_NAME.conf (choose your own application name) and paste the following code into it:
 
 > \<VirtualHost *:80>
 >   ServerName APPLICATION_NAME
@@ -92,13 +96,15 @@ Now create a file called APPLICATION_NAME.conf (choose your own application name
 >   CustomLog PATH_TO_SOURCE/log/access.log combined
 > \</VirtualHost>
 
-Now enable your site
+Now enable your site:
+
 `a2ensite APPLICATION_NAME.conf`
 
-and reload apache
+and restart Apache:
+
 `service apache2 reload`
 
-Finaly edit your host file (/etc/hosts)to redirect APPLICATION_NAME to your local host. Add the following line to it
+Finally, edit your hosts file (`/etc/hosts`) to redirect APPLICATION_NAME to your local host. Insert the following line:
 > 127.0.0.1     APPLICATION_NAME
 
-Now you can view the application by browsing APPLICATION_NAME.
+Now you can view the application by navigating your browser to APPLICATION_NAME.
