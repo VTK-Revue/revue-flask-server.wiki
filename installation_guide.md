@@ -35,13 +35,14 @@ To keep your full system clear we use a virutal environment to install python an
 
 `virtualenv venv`
 
-and install the required packages.
+Every time you want to run the application you have to activate the virtual environment. 
+
+`PATH_TO_SOURCE/venv/bin/activate`
+
+and install the required packages into the virtual environment.
 
 `pip install -r PATH_TO_SOURCE/application/requirements.txt`
 
-Every time you want to run the application you have to activate the virtual environment.
-
-`PATH_TO_SOURCE/venv/bin/activate`
 
 You can now run the application on your local system by running
 
