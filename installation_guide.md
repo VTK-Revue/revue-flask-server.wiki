@@ -22,7 +22,7 @@ When running Ubuntu, this command also instantiates a new database cluster calle
 
 Create a user for the postgres database (with $USER, a username of your choice):
 
-```
+```bash
 sudo -u postgres createuser --superuser $USER
 sudo -u postgres psql
 \password $USER
@@ -32,19 +32,19 @@ sudo -u postgres psql
 
 Install PhpPgAdmin by downloading the tar into /var/www and extracting it, rename the folder to phpPgAdmin and remove the tar again.
 
-```
+```bash
 cd /var/www
-sudo wget http://downloads.sourceforge.net/phppgadmin/phpPgAdmin-5.1.tar.gz?download
-sudo tar xvf phpPgAdmin-5.1.tar.gz?download
+sudo wget http://downloads.sourceforge.net/phppgadmin/phpPgAdmin-5.1.tar.gz
+sudo tar xvf phpPgAdmin-5.1.tar.gz
 sudo mv phpPgAdmin-5.1 phpPgAdmin
-sudo rm phpPgAdmin-5.1.tar.gz?download
+sudo rm phpPgAdmin-5.1.tar.gz
 ```
 
 Also make sure you do the following changes to the config.inc.php file in the phpPgAdmin/conf directory:
 
 Change respectively:
 
-```
+```php
 $conf['servers'][0]['desc'] = 'PostgreSQL';
 $conf['servers'][0]['host'] = '';
 ```
