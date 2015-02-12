@@ -1,6 +1,6 @@
 # Installation guide
 
-This guide will help you installing the revue-flask server. The guide is written for and tested with a clean installation of Ubuntu 14.04 LTS.
+This guide will help you installing the revue-flask server. The guide is written for and tested with a not-so-clean installation of Ubuntu 14.04 LTS.
 
 ## 1. Requirements
 
@@ -25,6 +25,9 @@ Create a user for the postgres database (with $USER, a username of your choice):
 ```bash
 sudo -u postgres createuser --superuser $USER
 sudo -u postgres psql
+```
+In the PostgreSQL shell:
+```PG
 \password $USER
 ```
 
