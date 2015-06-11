@@ -96,10 +96,12 @@ This will redirect your browser to the virtualhost of phpPgAdmin. Just surf to p
 
 ### Python
 
-We also need a python package installed on our system:
+We also need two python packages installed on our system:
 ```
-sudo apt-get install python-dev
+sudo apt-get install python-dev libpq-dev
 ```
+
+Now we are ready to get the system files.
 
 ## 2. Getting the repository files
 
