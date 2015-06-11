@@ -94,6 +94,13 @@ Add the next line to your /etc/hosts
 
 This will redirect your browser to the virtualhost of phpPgAdmin. Just surf to phppgadmin/ and login with your created user.
 
+### Python
+
+We also need a python package installed on our system:
+```
+sudo apt-get install python-dev
+```
+
 ## 2. Getting the repository files
 
 Install git on your system. On Ubuntu/Debian:
