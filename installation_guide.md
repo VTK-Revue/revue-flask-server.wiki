@@ -123,7 +123,7 @@ Every time you want to work on the project you have to activate the virtual envi
 
 ```
 cd $<path_to_source>
-./venv/bin/activate
+. venv/bin/activate
 ```
 
 To get started, install all dependencies into the virtual environment:
