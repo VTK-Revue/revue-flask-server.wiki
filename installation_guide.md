@@ -116,7 +116,7 @@ mkdir $<path_to_source>
 cd $<path_to_source>
 mkdir application
 cd application
-git clone https://github.com/VTK-Revue/revue-flask-server.git
+git clone https://github.com/VTK-Revue/revue-flask-server.git .
 ```
 
 ## 3. Installing and configuring Virtualenv
