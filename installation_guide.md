@@ -1,6 +1,6 @@
 # Installation guide
 
-This guide will help you installing the revue-flask server. The guide is written for and tested with a not-so-clean installation of Ubuntu 14.04 LTS.
+This guide will help you installing the revue-flask server. The guide is written for and tested with a clean installation of Ubuntu 14.04 LTS.
 
 ## 1. Requirements
 
@@ -32,6 +32,11 @@ In the PostgreSQL shell:
 ```
 
 ### PhpPgAdmin (not required, but very handy)
+
+If you want to use phpPgAdmin you will need to install php and its php_pgsql module.
+```bash
+sudo apt-get install php5 php_pgsql
+```
 
 Install PhpPgAdmin by downloading the tar into /var/www and extracting it, rename the folder to phpPgAdmin and remove the tar again.
 
