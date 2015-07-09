@@ -1,6 +1,11 @@
+# Install the database
+Create schemas 'general' and 'content' in your PostgreSQL database.
+`python manage.py version_control`
+`python manage.py upgrade`
+
 # Create an account
 /register
-# Activate the account
+## Activate the account
 Temporarily disable the admin_required wrapper in utilities/permissions/__init__.py
 
     `def wrap(*args, **kwargs):`
