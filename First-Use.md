@@ -1,7 +1,7 @@
 # Install the database
-Create schemas 'general' and 'content' in your PostgreSQL database.
-`python manage.py version_control`
-`python manage.py upgrade`
+Create schemas 'general' and 'content' in your PostgreSQL database.  
+`python manage.py version_control`  
+`python manage.py upgrade`  
 
 # Create an account
 /register
