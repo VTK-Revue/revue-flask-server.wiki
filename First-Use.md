@@ -6,7 +6,7 @@ Create schemas 'general' and 'content' in your PostgreSQL database.
 # Create an account
 /register
 ## Activate the account
-Temporarily disable the admin_required wrapper in utilities/permissions/__init__.py
+Temporarily disable the admin_required wrapper in utilities/permissions/\_\_init\_\_.py
 
     def wrap(*args, **kwargs):
         return f(*args, **kwargs)
