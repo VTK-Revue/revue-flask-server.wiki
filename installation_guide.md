@@ -35,7 +35,7 @@ In the PostgreSQL shell:
 
 If you want to use phpPgAdmin you will need to install php and its php_pgsql module.
 ```bash
-sudo apt-get install php5 php_pgsql
+sudo apt-get install php5 php5-pgsql libapache2-mod-php5
 ```
 
 Install PhpPgAdmin by downloading the tar into /var/www and extracting it, rename the folder to phpPgAdmin and remove the tar again.
