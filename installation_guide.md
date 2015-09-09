@@ -98,7 +98,7 @@ This will redirect your browser to the virtualhost of phpPgAdmin. Just surf to p
 
 We also need two python packages installed on our system:
 ```
-sudo apt-get install python-dev libpq-dev
+sudo apt-get install python3-dev libpq-dev
 ```
 
 Now we are ready to get the system files.
@@ -123,21 +123,25 @@ git clone https://github.com/VTK-Revue/revue-flask-server.git .
 To keep your current system unaffected we will use a virtual environment: a separate installation of python and our additional dependencies. This way it is also possible to use different versions of python for different projects on the same system.
 
 ```
-sudo apt-get install python-virtualenv
-cd <path_to_source>
-virtualenv venv
+sudo pip install virtualenvwrapper
+which python3
+mkvirtualenv --python=/usr/local/bin/python3 revue-flask-server
+vi $VIRTUAL_ENV/bin/postactivate
 ```
+Add the following line:
 
+```
+cd <path-to-source>
+```
 Every time you want to work on the project you have to activate the virtual environment:
 
 ```
-cd $<path_to_source>
-. venv/bin/activate
+workon revue-flask-server
 ```
 
 To get started, install all dependencies into the virtual environment:
 
-`pip install -r <path_to_source>/application/requirements.txt`
+`pip install -r <path_to_source>/requirements.txt`
 
 ## 4. Setting up Configurations
 
