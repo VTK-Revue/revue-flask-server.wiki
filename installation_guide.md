@@ -147,8 +147,12 @@ To get started, install all dependencies into the virtual environment:
 
 Create a new postgresql user (with commandline or through phpPgAdmin), create a new database and grant this new user all the rights to this database.
 
-Now setup the environment variables.
+Now setup the environment variables in the following file:
 
+```
+vi $VIRTUAL_ENV/bin/postactivate
+```
+Add
 ```
 export SECRET_KEY='<sercret_key>'
 export DATABASE_URL='postgresql://<database_user>:<database_user_password>@localhost/<database_name>'
