@@ -5,6 +5,6 @@
 
 ### How to install this?
 You can install this server by following the this guide:
-[installation](installation_guide)
+[installation](InstallationGuide)
 
 ### Licence
