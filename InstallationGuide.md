@@ -51,7 +51,7 @@ sudo -u posgres psql
   * browse to revue-dev/phppgadmin
   * Log in with the credentials you just entered
     * Create a database (e.g. 'revue-dev')
-    * In this database create all schemas (alembic can't do this on its own). At the time of writing, you need `content` and `general`
+    * In this database create all schemas (alembic can't do this on its own). At the time of writing, you need `content`, `mail` and `general`
 	
 ## Set up working environment
 * Install git and create a SSH Key for you Guest OS
