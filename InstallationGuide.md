@@ -67,9 +67,11 @@ git clone git@github.com:VTK-Revue/revue-flask-server.git
 * Install required packages and create a virtual environment
 ```
 sudo apt-get install python3 libpq-dev python3-pip
-sudo apt-get install virtualenvwrapper
+sudo apt-get install virtualenvwrapper # or sudo pip install virtualenvwrapper
 export WORKON_HOME=~/venvs
 mkdir -p $WORKON_HOME
+source /usr/local/bin/virtualenvwrapper.sh # otherwise mkvirtualenv won't be recognized as a command
+echo "source \"/usr/local/bin/virtualenvwrapper.sh\"" >> ~/.bashrc # always source virtualenvwrapper
 mkvirtualenv -a ./revue-flask-server --python /usr/bin/python3 revue-flask-server
 ```
 * Configure the virtual environment so it can access the database
