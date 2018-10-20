@@ -6,6 +6,7 @@ In the Ubuntu Server Setup, only select 'openSSH server' when asked which packag
 
 * Add a Host-only network adapter:
   * VM Settings -> Network -> Adapter 2: Host-only adapter
+  * Find what the adapter is called in the guest OS by typing `ip link` (probably eth1 or enp0s8, in the example we'll proceed with eth1) 
   * Add the following lines to /etc/network/interfaces in the guest OS (sudo required):
 ```
 auto eth1
