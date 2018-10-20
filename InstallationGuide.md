@@ -35,6 +35,7 @@ sudo apt-get install phppgadmin
 * Configure PhpPgAdmin
   * Uncomment the line `allow from all` from the file `/etc/apache2/conf.d/phppgadmin`.
   * Copy `/etc/apache2/conf.d/phppgadmin` to `/etc/apache2/conf-available/phppgadmin.conf`
+  * In newer versions, conf.d doesn't exist anymore, and neither does the line `allow from all`. Just comment out the `Require local` line in both `/etc/apache2/conf-enabled/phppgadmin.conf` and `/etc/apache2/conf-available/phppgadmin.conf`
   * Enable this configuration:
 ```
 sudo a2enconf phppgadmin
