@@ -111,7 +111,7 @@ _This guide uses funcationalities that are only available the professional editi
     * Choose: `Add remote`
       * host: `revue-dev` (the one you choose at the `/etc/hosts` file)
       * python interpreter path: `/home/<username>/venvs/revue-flask-server/bin/python`
-* Upon opening a source file for the first time in PyCharm, you'll be asked to `install requirements`.
+* Upon opening a source file for the first time in PyCharm, you'll be asked to `install requirements`. If not, you can do this manually by running `pip install -r requirements.txt`.
 
 ## Create tables
 Every time you login to the Guest OS, you can run `workon revue-flask-server` to activate the virtual environment. Your session's pwd will be changed to the project directory as well.
